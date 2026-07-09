@@ -1,0 +1,6 @@
+nicegui==1.4.25
+openai>=1.55.3
+python-dotenv==1.0.1
+langchain>=0.2.16
+langchain-openai>=0.1.25
+langchain-core>=0.2.38
