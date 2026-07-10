@@ -1,0 +1,12 @@
+﻿.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+.nicegui/
+.DS_Store
+.vscode/
+.idea/
